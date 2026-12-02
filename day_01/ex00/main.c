@@ -5,6 +5,7 @@
 #include "../../get_next_line.h"
 
 int main(){
+    // open the input file
     int fd = open("day_01/input", O_RDONLY);
     if (fd == -1){
         printf("error: %d\n", errno);
