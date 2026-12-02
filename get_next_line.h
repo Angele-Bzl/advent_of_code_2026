@@ -1,15 +1,3 @@
-/* ************************************************************************** */
-/*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   get_next_line.h                                    :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: abarzila <abarzila@student.42.fr>          +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2024/11/29 10:00:57 by abarzila          #+#    #+#             */
-/*   Updated: 2024/12/06 15:11:34 by abarzila         ###   ########.fr       */
-/*                                                                            */
-/* ************************************************************************** */
-
 #ifndef GET_NEXT_LINE_H
 # define GET_NEXT_LINE_H
 
@@ -23,5 +11,6 @@
 char	*get_next_line(int fd);
 size_t	slen(const char *str);
 char	*clear_line(char *line);
+char	*ft_strjoin(char const *s1, char const *s2);
 
 #endif

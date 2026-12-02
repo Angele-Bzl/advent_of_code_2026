@@ -25,7 +25,7 @@ int main(){
     while (str[step]){
         // find the letter
         next_color = str[step];
-        printf("next_color = %c\n", str[step]);
+        // printf("next_color = %c\n", str[step]);
         // compare it to the letter in the pattern
         for (next_color_i = 0 ; next_color_i < PATTERN_LENGTH ; next_color_i++){
             if (PATTERN[next_color_i] == next_color){
